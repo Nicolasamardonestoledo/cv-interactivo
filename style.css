@@ -1,0 +1,196 @@
+/* =========================================
+   CONFIGURACIÓN GENERAL
+========================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    padding-top: 90px;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(120deg, #f4f6f9, #e9ecf1);
+    color: #2c2c2c;
+    line-height: 1.7;
+}
+
+/* =========================================
+   NAVBAR
+========================================= */
+
+.navbar {
+    background: linear-gradient(90deg, #0d6efd, #0b5ed7);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+
+.navbar-brand {
+    font-weight: 600;
+    letter-spacing: 1px;
+    font-size: 1.2rem;
+}
+
+.nav-link {
+    font-weight: 500;
+    margin-left: 15px;
+    transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+    color: #ffc107 !important;
+}
+
+/* =========================================
+   SECCIONES GENERALES
+========================================= */
+
+.seccion {
+    background-color: #ffffff;
+    padding: 40px;
+    margin-bottom: 70px;
+    border-radius: 18px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+    animation: aparecer 0.8s ease;
+}
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.seccion h2 {
+    font-weight: 600;
+    margin-bottom: 25px;
+    position: relative;
+}
+
+.seccion h2::after {
+    content: "";
+    width: 60px;
+    height: 4px;
+    background-color: #0d6efd;
+    position: absolute;
+    bottom: -8px;
+    left: 0;
+    border-radius: 5px;
+}
+
+/* =========================================
+   LISTAS
+========================================= */
+
+.seccion ul {
+    margin-left: 20px;
+}
+
+.seccion ul li {
+    margin-bottom: 8px;
+}
+
+/* =========================================
+   BOTONES
+========================================= */
+
+.btn {
+    border-radius: 30px;
+    padding: 8px 22px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.btn-primary {
+    background: linear-gradient(90deg, #0d6efd, #0b5ed7);
+    border: none;
+}
+
+.btn-primary:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(13, 110, 253, 0.4);
+}
+
+.btn-success {
+    background: linear-gradient(90deg, #198754, #157347);
+    border: none;
+}
+
+.btn-success:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(25, 135, 84, 0.4);
+}
+
+/* =========================================
+   FORMULARIO
+========================================= */
+
+form {
+    max-width: 420px;
+}
+
+input {
+    border-radius: 12px;
+    border: 1px solid #ccc;
+    padding: 10px;
+}
+
+input:focus {
+    border-color: #0d6efd;
+    box-shadow: 0 0 0 0.15rem rgba(13, 110, 253, 0.25);
+}
+
+/* =========================================
+   MENSAJE DEL FORMULARIO
+========================================= */
+
+#mensaje {
+    font-weight: 500;
+    margin-top: 10px;
+}
+
+/* =========================================
+   MODO OSCURO (JS)
+========================================= */
+
+.modo-oscuro {
+    background: linear-gradient(120deg, #1a1a1a, #0f0f0f) !important;
+    color: #f1f1f1 !important;
+}
+
+.modo-oscuro h2::after {
+    background-color: #ffc107;
+}
+
+.modo-oscuro ul li {
+    color: #e0e0e0;
+}
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 768px) {
+    body {
+        padding-top: 110px;
+    }
+
+    .seccion {
+        padding: 25px;
+    }
+
+    .navbar-nav {
+        text-align: center;
+    }
+
+    .nav-link {
+        margin-left: 0;
+        padding: 10px;
+    }
+}
